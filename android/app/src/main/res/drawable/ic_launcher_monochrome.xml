@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour layer for Android 13+ themed icons; clock hands are cut out. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M30,60 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 z M52.25,49 h3.5 v12.75 h-3.5 z M55.75,58.25 h7.25 v3.5 h-7.25 z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M52.5,22 h3 v8 h-3 z M54,27 L56.65,34.36 L64.46,34.6 L58.28,39.39 L60.47,46.9 L54,42.5 L47.53,46.9 L49.72,39.39 L43.54,34.6 L51.35,34.36 Z" />
+</vector>
